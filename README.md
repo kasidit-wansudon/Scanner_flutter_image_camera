@@ -1,18 +1,13 @@
-# kasidi Commit
+# Scanner_flutter_image_camera
 
-# test_scan
+Study project from April to June 2023: reads a QR code or barcode from a picture (`image_picker`) or from the camera, with flash, using the `scan` package.
 
-A new Flutter project.
+Not maintained. Written with Flutter 3.7.9. Last checked in December 2026 with Flutter 3.47.5: analysis and web build pass. There are no tests.
+Android and iOS builds were not tried again. In a browser the app opens, but the `scan` package only works on Android and iOS.
 
-## Getting Started
+## Run
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```sh
+flutter pub get
+flutter run -d <device>
+```
